@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\SampleLifetimes.Core\SampleLifetimes.Core.csproj" />
+  </ItemGroup>
+
+</Project>

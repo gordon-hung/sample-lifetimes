@@ -1,0 +1,6 @@
+@SampleLifetimes.ApiService_HostAddress = http://localhost:5204
+
+GET {{SampleLifetimes.ApiService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

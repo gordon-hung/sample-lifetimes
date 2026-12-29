@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-lifetimes-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-lifetimes**.
 
 ## Read the README first
 
@@ -15,20 +15,20 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-lifetimes-sample`
-- Solution: `GHLearning.LifetimesSample.sln`
+- GitHub: `gordon-hung/sample-lifetimes`
+- Solution: `SampleLifetimes.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleLifetimes.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.LifetimesSample.ApiService/GHLearning.LifetimesSample.ApiService.csproj` (web)
-  - `src/GHLearning.LifetimesSample.Core/GHLearning.LifetimesSample.Core.csproj` (library/app)
-  - `src/GHLearning.LifetimesSample.Migrations/GHLearning.LifetimesSample.Migrations.csproj` (library/app)
-  - `src/GHLearning.LifetimesSample.Repositories/GHLearning.LifetimesSample.Repositories.csproj` (library/app)
-  - `src/GHLearning.LifetimesSample.Services/GHLearning.LifetimesSample.Services.csproj` (library/app)
-  - `test/GHLearning.LifetimesSample.IntegrationTests/GHLearning.LifetimesSample.IntegrationTests.csproj` (tests)
-  - `test/GHLearning.LifetimesSample.MigrationsTests/GHLearning.LifetimesSample.MigrationsTests.csproj` (tests)
-  - `test/GHLearning.LifetimesSample.RepositoriesTests/GHLearning.LifetimesSample.RepositoriesTests.csproj` (tests)
-  - `test/GHLearning.LifetimesSample.ServicesTests/GHLearning.LifetimesSample.ServicesTests.csproj` (tests)
+  - `src/SampleLifetimes.ApiService/SampleLifetimes.ApiService.csproj` (web)
+  - `src/SampleLifetimes.Core/SampleLifetimes.Core.csproj` (library/app)
+  - `src/SampleLifetimes.Migrations/SampleLifetimes.Migrations.csproj` (library/app)
+  - `src/SampleLifetimes.Repositories/SampleLifetimes.Repositories.csproj` (library/app)
+  - `src/SampleLifetimes.Services/SampleLifetimes.Services.csproj` (library/app)
+  - `test/SampleLifetimes.IntegrationTests/SampleLifetimes.IntegrationTests.csproj` (tests)
+  - `test/SampleLifetimes.MigrationsTests/SampleLifetimes.MigrationsTests.csproj` (tests)
+  - `test/SampleLifetimes.RepositoriesTests/SampleLifetimes.RepositoriesTests.csproj` (tests)
+  - `test/SampleLifetimes.ServicesTests/SampleLifetimes.ServicesTests.csproj` (tests)
 
 ## Build and test
 
