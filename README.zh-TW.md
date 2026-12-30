@@ -1,6 +1,6 @@
 # sample-lifetimes
 
-[![.NET](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/sample-lifetimes/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-lifetimes)
+[![.NET](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-lifetimes) [![codecov](https://codecov.io/github/gordon-hung/sample-lifetimes/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-lifetimes)
 
 [English](README.md) | **繁體中文**
 
