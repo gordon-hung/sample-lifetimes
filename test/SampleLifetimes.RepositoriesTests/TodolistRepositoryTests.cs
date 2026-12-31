@@ -46,6 +46,14 @@ public class TodolistRepositoryTests
 			fakeSequentialGuidGenerator);
 
 		await sut.AddAsync(source);
+
+		var actual = await fakeContext.Todolists.SingleAsync();
+		Assert.Equal(id, actual.Id);
+		Assert.Equal(source.Title, actual.Title);
+		Assert.Equal(source.Content, actual.Content);
+		Assert.Equal((int)TodolistStatus.Pending, actual.Status);
+		Assert.Equal(currentTime.UtcDateTime, actual.CreatedAt);
+		Assert.Equal(currentTime.UtcDateTime, actual.UpdatedAt);
 	}
 
 	[Fact]

@@ -29,15 +29,11 @@ public class TodolistControllerUnitTests
 			Content: "Content"
 		);
 
+		var fakeTodolistService = Substitute.For<ITodolistService>();
 		var web = new ApiServiceApplicationTests(builder =>
 		{
 			var fakeSequentialGuidGenerator = Substitute.For<ISequentialGuidGenerator>();
-			var fakeTodolistService = Substitute.For<ITodolistService>();
 			var fakeTodolistRepository = Substitute.For<ITodolistRepository>();
-
-			_ = fakeTodolistService.AddAsync(
-						source: Arg.Is<TodolistAdd>(compare => compare.Title == source.Title && compare.Content == source.Content),
-						cancellationToken: Arg.Any<CancellationToken>());
 
 			_ = builder.ConfigureServices(services => _ = services.AddTransient(_ => fakeSequentialGuidGenerator));
 			_ = builder.ConfigureServices(services => _ = services.AddTransient(_ => fakeTodolistService));
@@ -52,6 +48,9 @@ public class TodolistControllerUnitTests
 			jsonContent);
 
 		_ = httpResponseMessage.EnsureSuccessStatusCode();
+		await fakeTodolistService.Received(1).AddAsync(
+			source: Arg.Is<TodolistAdd>(compare => compare.Title == source.Title && compare.Content == source.Content),
+			cancellationToken: Arg.Any<CancellationToken>());
 	}
 
 	[Fact]
@@ -100,15 +99,11 @@ public class TodolistControllerUnitTests
 	{
 		var id = Guid.NewGuid();
 
+		var fakeTodolistService = Substitute.For<ITodolistService>();
 		var web = new ApiServiceApplicationTests(builder =>
 		{
 			var fakeSequentialGuidGenerator = Substitute.For<ISequentialGuidGenerator>();
-			var fakeTodolistService = Substitute.For<ITodolistService>();
 			var fakeTodolistRepository = Substitute.For<ITodolistRepository>();
-
-			_ = fakeTodolistService.CompletedAsync(
-				id: Arg.Is(id),
-				cancellationToken: Arg.Any<CancellationToken>());
 
 			_ = builder.ConfigureServices(services => _ = services.AddTransient(_ => fakeSequentialGuidGenerator));
 			_ = builder.ConfigureServices(services => _ = services.AddTransient(_ => fakeTodolistService));
@@ -122,6 +117,7 @@ public class TodolistControllerUnitTests
 			content: null);
 
 		_ = httpResponseMessage.EnsureSuccessStatusCode();
+		await fakeTodolistService.Received(1).CompletedAsync(id, Arg.Any<CancellationToken>());
 	}
 
 	[Fact]
@@ -129,15 +125,11 @@ public class TodolistControllerUnitTests
 	{
 		var id = Guid.NewGuid();
 
+		var fakeTodolistService = Substitute.For<ITodolistService>();
 		var web = new ApiServiceApplicationTests(builder =>
 		{
 			var fakeSequentialGuidGenerator = Substitute.For<ISequentialGuidGenerator>();
-			var fakeTodolistService = Substitute.For<ITodolistService>();
 			var fakeTodolistRepository = Substitute.For<ITodolistRepository>();
-
-			_ = fakeTodolistService.DeleteAsync(
-				id: Arg.Is(id),
-				cancellationToken: Arg.Any<CancellationToken>());
 
 			_ = builder.ConfigureServices(services => _ = services.AddTransient(_ => fakeSequentialGuidGenerator));
 			_ = builder.ConfigureServices(services => _ = services.AddTransient(_ => fakeTodolistService));
@@ -150,5 +142,6 @@ public class TodolistControllerUnitTests
 			requestUri: $"/api/Todolist/{id}");
 
 		_ = httpResponseMessage.EnsureSuccessStatusCode();
+		await fakeTodolistService.Received(1).DeleteAsync(id, Arg.Any<CancellationToken>());
 	}
 }
