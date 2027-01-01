@@ -1,6 +1,6 @@
 # sample-lifetimes
 
-[![.NET](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-lifetimes) [![codecov](https://codecov.io/github/gordon-hung/sample-lifetimes/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-lifetimes) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-lifetimes&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-lifetimes)
+[![.NET](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-lifetimes) [![codecov](https://codecov.io/github/gordon-hung/sample-lifetimes/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-lifetimes) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-lifetimes&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-lifetimes) [![OSV-Scanner](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/osv-scanner.yml/badge.svg)](https://github.com/gordon-hung/sample-lifetimes/actions/workflows/osv-scanner.yml)
 
 **English** | [繁體中文](README.zh-TW.md)
 
